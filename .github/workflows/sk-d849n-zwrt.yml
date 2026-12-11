@@ -6,7 +6,7 @@ on:
       target_profile:
         description: '目标机型 (Target Profile)'
         required: true
-        default: 'zte_zxslc-sr1010'
+        default: 'skyworth_sk-d849n-cu'
         type: choice
         options:
           - zte_zxslc-sr1010
