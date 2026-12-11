@@ -1,4 +1,4 @@
-name: Build ImmortalWrt for ZTE ZX279133 / ZX279132
+name: Build ImmortalWrt for skyworth_sk-d849n-cu ZTE ZX279133 / ZX279132
 
 on:
   workflow_dispatch:
@@ -25,7 +25,7 @@ on:
       extra_packages:
         description: '额外可选插件 (空格分隔，如: luci-app-zte-iptv luci-app-prism dae mcfast luci-app-fwupdate)'
         required: false
-        default: ''
+        default: 'luci-app-zte-iptv'
         type: string
       build_initramfs:
         description: '强制开启 ramdisk 以确保生成 initramfs.itb'
